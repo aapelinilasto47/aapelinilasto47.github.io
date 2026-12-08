@@ -16,8 +16,8 @@ function MeCard({ lang = "fi" }) {
       <h2>Aapeli Nilasto</h2>
       <p>
         {lang === "fi"
-          ? "Full Stack -kehittäjä, joka on erikoistunut TypeScriptiin, Pythoniin ja laadunvarmistukseen (QA). Intohimona tehokkaiden, turvallisten ja skaalautuvien verkkosovelluste rakentaminen."
-          : "Full Stack Developer specializing in TypeScript, Python, and QA. Passionate about building efficient, safe, and scalable web applications."}
+          ? "IT-tradenomi (BBA), jonka vahvuutena ovat ohjelmistojen laadunvarmistus (QA), testausautomaatio sekä full-stack-kehitys (TypeScript, Python, React). Intohimona luotettavien, turvallisten ja toimivien verkkosovellusten rakentaminen ja testaaminen."
+          : "BBA in Business IT specializing in software quality assurance (QA), test automation, and full-stack development (TypeScript, Python, React). Passionate about building and testing reliable, secure, and efficient web applications."}
       </p>
     </div>
   );

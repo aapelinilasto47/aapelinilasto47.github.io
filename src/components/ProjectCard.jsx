@@ -15,7 +15,7 @@ function ProjectCard({ project, lang = "fi" }) {
       {project?.link && (
         <a href={project.link} target="_blank" rel="noopener noreferrer">
           {lang === "fi"
-            ? "Linkki GitHub-repositorioosi"
+            ? "Linkki GitHub-repositoriooni"
             : "Link to GitHub Repository"}
         </a>
       )}

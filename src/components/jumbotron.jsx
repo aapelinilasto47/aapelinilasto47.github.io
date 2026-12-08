@@ -10,8 +10,8 @@ function Jumbotron({ lang = "fi" }) {
       </h1>
       <p>
         {lang === "fi"
-          ? "Tutustu projekteihini ja osaamiseeni ohjelmistokehityksen parissa."
-          : "Discover my projects and skills in software development."}
+          ? "Tutustu projekteihini ja osaamiseeni ohjelmistokehityksen sekä laadunvarmistuksen (QA) parissa."
+          : "Discover my projects and skills in software development and quality assurance (QA)."}
       </p>
     </div>
   );
