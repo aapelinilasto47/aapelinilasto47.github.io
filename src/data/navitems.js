@@ -23,7 +23,7 @@ export const navItems = [
     fi: "Ota yhteyttä",
   }),
   new NavItem(4, "Courses", "courses", "#657af0", "#1900ff", {
-    en: "Courses",
-    fi: "Kurssit",
+    en: "Studies",
+    fi: "Opinnot",
   }),
 ];
