@@ -7,7 +7,7 @@ import MeCard from "./components/MeCard.jsx";
 import NavBlock from "./components/navBlock.jsx";
 import WorkCard from "./components/WorkCard.jsx";
 import naamaKuva from "./assets/apenaama.png";
-import CV from "./assets/apecv2.pdf";
+import CV from "./assets/Aapeli_Nilasto_CV_2027.pdf";
 import StudyCard from "./components/StudyCard.jsx";
 import ContactCard from "./components/contactCard.jsx";
 import LanguageToggle from "./components/LanguageToggle.jsx";
